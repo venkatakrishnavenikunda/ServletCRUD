@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>ServletCRUD</display-name>
+
+    <!-- Add Student -->
+    <servlet>
+        <servlet-name>addStudent</servlet-name>
+        <servlet-class>servlets.AddServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>addStudent</servlet-name>
+        <url-pattern>/add</url-pattern>
+    </servlet-mapping>
+
+    <!-- Display Student -->
+    <servlet>
+        <servlet-name>getStudent</servlet-name>
+        <servlet-class>servlets.DisplayServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>getStudent</servlet-name>
+        <url-pattern>/display</url-pattern>
+    </servlet-mapping>
+
+    <!-- Search Student -->
+    <servlet>
+        <servlet-name>GetServlet</servlet-name>
+        <servlet-class>servlets.GetServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>GetServlet</servlet-name>
+        <url-pattern>/search</url-pattern>
+    </servlet-mapping>
+
+    <!-- Update Student -->
+    <servlet>
+        <servlet-name>UpdateServlet</servlet-name>
+        <servlet-class>servlets.UpdateServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateServlet</servlet-name>
+        <url-pattern>/edit</url-pattern>
+    </servlet-mapping>
+
+<!-- Display All -->
+    <servlet>
+        <servlet-name>displayAll</servlet-name>
+        <servlet-class>servlets.DisplayAllServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>displayAll</servlet-name>
+        <url-pattern>/displayAll</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Delete Student -->
+    <servlet>
+        <servlet-name>deleteStudent</servlet-name>
+        <servlet-class>servlets.DeleteServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>deleteStudent</servlet-name>
+        <url-pattern>/delete</url-pattern>
+    </servlet-mapping>
+
+</web-app>
